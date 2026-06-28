@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100">
+  <!-- Connections -->
+  <line x1="50" y1="28" x2="25" y2="72" stroke="#6366f1" stroke-width="6" stroke-linecap="round" />
+  <line x1="50" y1="28" x2="75" y2="72" stroke="#e11d48" stroke-width="6" stroke-linecap="round" />
+  
+  <!-- Root Node (Indigo/Blue) -->
+  <circle cx="50" cy="28" r="15" fill="#4f46e5" stroke="#ffffff" stroke-width="4" />
+  
+  <!-- Left Child Node (Black/Dark) -->
+  <circle cx="25" cy="72" r="13" fill="#1e293b" stroke="#6366f1" stroke-width="4" />
+  
+  <!-- Right Child Node (Red) -->
+  <circle cx="75" cy="72" r="13" fill="#be123c" stroke="#f43f5e" stroke-width="4" />
+</svg>
