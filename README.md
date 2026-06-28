@@ -84,12 +84,3 @@ Caso possua a ferramenta `make` instalada, pode usar atalhos rápidos:
 - **`make stop`**: Para e remove o container `simulador`.
 - **`make clean`**: Remove o container e deleta a imagem Docker local.
 
----
-
-## 📦 Build para Produção (Sem Docker)
-
-Para gerar uma versão otimizada e compilada do site para hospedagem em servidores estáticos tradicionais, execute:
-```bash
-npm run build
-```
-Os arquivos gerados para publicação estarão localizados no diretório `/dist`.
